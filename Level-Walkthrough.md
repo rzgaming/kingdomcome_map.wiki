@@ -13,7 +13,11 @@ Hallway
 
 ![](https://github.com/rzgaming/kingdomcome_map/blob/main/PXL_20201119_184816427.jpg?=raw)
 
+You notices that there is a change in atmosphere after your first encounter. The room sounds more ambient and the light from the main hall is lightly coming through into that hall. There is two way the player can go down. The left goes to a switch with a hidden room behind it when it's activated. The other leads to a lengthy hallway that lead to downstairs. As you progress downstairs, the lights gets dimmer and dimmer than eventually changes to a red color. The wall are no longer in cobblestone and marble but with rusty and industrial textures to develop a sense of unease with the player.
+
 Corridor/Basement Exit
 ***
 
 ![](https://github.com/rzgaming/kingdomcome_map/blob/main/PXL_20201119_184806657.jpg?=raw)
+
+You reach the bottom the stair well with a sense of ambiance still present. There is a large door your way that opens the basement. This door is activated by a switch next to it. You activate it, you are greeted by an entourage of swarmers and larger enemies that had been hidden there. Now the main goal is to find the exit in the basement to finish the level.
