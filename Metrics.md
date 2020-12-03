@@ -51,7 +51,7 @@ Using my level concept as a basis, the stair steps have to be the same in height
 
 10. What is the max angle of a ramp you want to use?
 
-!()[https://github.com/rzgaming/kingdomcome_map/blob/main/Capture35.PNG?=raw]
+![](https://github.com/rzgaming/kingdomcome_map/blob/main/Capture35.PNG?=raw)
 
 In this example portion of the map, this will be show the angle that the player will be able to traverse on. Slope one is at 15 degrees, slope 2 is 45 degrees and slope 3 is 90 degrees. The first two, the player is able to travel across but the difference is the ease that player can walk on it is greater in slope 1 versus slope 2. Slope 3 you are not able to walk on it due to how stop it is. 
 
