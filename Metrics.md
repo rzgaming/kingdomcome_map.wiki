@@ -71,3 +71,7 @@ The shortest hallway has to be towards the secret room. It will be masked behind
 
 I will only have one lengthy hallway. This is the hallway that will lead for the side hallway to the basement. The reason why is that I am aiming to create a tone shift when it comes to the level's atmosphere.
 
+***
+**VIDEO VERSION**
+
+[![Youtube Thumbnail](https://yt-embed.herokuapp.com/embed?v=M_vl1umEW1c)](https://youtu.be/M_vl1umEW1c)
