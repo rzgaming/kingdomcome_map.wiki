@@ -6,7 +6,7 @@ MAP OVERIEW VIEW:
 
 ![ScreenShot1](https://github.com/rzgaming/kingdomcome_map/blob/main/Quake_%20KingdomCome1%2012_22_2020%2011_30_28%20PM.png?=raw)
 
-![ScreenShot2]https://github.com/rzgaming/kingdomcome_map/blob/main/Quake_%20KingdomCome1%2012_22_2020%2011_30_55%20PM.png?=raw)
+![ScreenShot2](https://github.com/rzgaming/kingdomcome_map/blob/main/Quake_%20KingdomCome1%2012_22_2020%2011_30_55%20PM.png?=raw)
 
 ![ScreenShot3](https://github.com/rzgaming/kingdomcome_map/blob/main/Quake_%20KingdomCome1%2012_22_2020%2011_31_57%20PM.png?=raw)
 
